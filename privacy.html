@@ -27,7 +27,7 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>具身图鉴 隐私政策</h1>
-<p class="meta">生效日期:2026 年 11 月 27 日</p>
+<p class="meta">生效日期:2026 年 12 月 4 日</p>
 
 <p>本政策说明 iPhone App「具身图鉴」(英文名 Robots &amp; AI Field Guide,以下称「本 App」)会把哪些数据发出这台手机、发给谁、为什么,以及哪些数据保存在手机上。本 App 由 Roma Tech LLC(以下称「我们」)发布。</p>
 
@@ -35,8 +35,8 @@
 <ul>
   <li>本 App 没有账号,不需要注册或登录。</li>
   <li>本 App 不做广告追踪,不使用广告标识符(IDFA),不把数据卖给或交给数据经纪商。</li>
-  <li>只有一种情况会发出数据:你在反馈旗子里写了反馈、点「发送」。</li>
-  <li>你在设置里填的孩子生日保存在这台手机上,App 不会把它发出去。除了随你开启的系统备份保存(见第二节),孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</li>
+  <li>数据只在两种情况下发出:你在反馈旗子里写了反馈、点「发送」(见第一节);「匿名使用统计」开着时,每天最多一条使用汇总(见第四节,可以在设置里关掉)。</li>
+  <li>你在设置里填的孩子生日保存在这台手机上,App 不会把它发出去。除了随你开启的系统备份保存(见第二节)和你自己写进反馈的话,孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</li>
 </ul>
 
 <h2>一、你主动发送反馈时会发出的数据</h2>
@@ -53,6 +53,7 @@
   <li>为这一条反馈新生成的一个随机编号。每条反馈都是新的编号,不跨反馈重复使用,不是设备标识。</li>
 </ul>
 <p>用途:找到并修好你说的问题;看哪类问题最常见,决定接下来改什么。</p>
+<p>TelemetryDeck 对反馈文字的做法和使用汇总一样:会把收到的数据汇总后用于它自己的分析;对 App 发来的数据,它不读取也不保存 IP 地址,不添加国家或位置(详见第四节末)。</p>
 
 <h3>2. 截图 → Apple iCloud(CloudKit)</h3>
 <p>反馈页上的「带上截图」开关默认关闭。只有你在发送前打开它,截图才会上传。这个开关会记住你上次的选择:打开一次后,以后发反馈时它仍是开着的,直到你把它关掉。上传的过程是:反馈文字送达之后,点旗子那一刻的屏幕截图存进本 App 在 Apple iCloud 上的 CloudKit 公共数据库。App 随截图写入的是:上面那个反馈随机编号、屏幕名、构建号;截图记录上不存你写的那段话。此外,CloudKit 会在每条记录上自动记下创建和修改的时间、你的 iCloud 账号在本 App 里的一个编号(见下),以及发出这条记录的设备的一个编号(依据:Apple《<a href="https://developer.apple.com/library/archive/documentation/DataManagement/Conceptual/CloudKitWebServicesReference/Types.html">CloudKit Web Services Reference</a>》「Record Dictionary」一节对 <code>created</code> / <code>modified</code> 的说明)。</p>
@@ -71,7 +72,7 @@
 <p>直接发送失败时,你可以改用系统分享面板,自己选择用邮件、信息等方式发出;发不发、发给谁由你决定,App 本身不上传。这条路发出的文字包括:App 名、屏幕名、版本号、时间和你写的话;「带上截图」开着时还有截图。这条路上的屏幕名有时比直接发送时更详细,可能带图鉴词条的编号(例如「Entry robot-figure-03」),但不带孩子的月龄。除了你自己写的话,这段文字里没有孩子的生日或月龄。那样发出的内容由你选择的 App 和收件人处理,适用它们各自的隐私政策。</p>
 
 <h3>5. 网络请求本身</h3>
-<p>直接发送反馈时,TelemetryDeck 和 Apple 的服务器会像收到任何网络请求一样,看到发出请求的 IP 地址和系统自动附带的请求信息。本 App 不把 IP 地址写进反馈内容。按 TelemetryDeck 的公开说明,它不保存 IP 地址(我们未另行核实)。</p>
+<p>直接发送反馈或使用统计时,TelemetryDeck 和 Apple 的服务器会像收到任何网络请求一样,看到发出请求的 IP 地址和系统自动附带的请求信息。发给 TelemetryDeck 的请求里,App 把系统默认附带的语言偏好(Accept-Language)换成固定的「en」,把带系统版本的 User-Agent 换成固定的「EmbodiedParent」,所以这两项不随你的设备变化。本 App 不把 IP 地址写进反馈或汇总内容。按 TelemetryDeck 的公开说明,它不保存 IP 地址(我们未另行核实)。</p>
 
 <h2>二、留在这台手机上的数据</h2>
 <p>以下数据保存在本 App 在这台手机上的本地存储里,App 不会把这些值本身发出去,也不会通过 iCloud 同步(例外见本节末和第五节):</p>
@@ -81,26 +82,41 @@
   <li>内容语言的选择;</li>
   <li>「带上截图」开关的选择;</li>
   <li>朗读功能的一次性提示是否已经显示过;</li>
-  <li>旧版首次引导里是否选过「浏览全部月龄」(只有用过旧版的才有)。</li>
+  <li>旧版首次引导里是否选过「浏览全部月龄」(只有用过旧版的才有);</li>
+  <li>「匿名使用统计」的开关、首次说明是否看过,以及还没发出的几天计数(最多留 7 天;发出的见第四节)。</li>
 </ul>
 <p>如果你开了 iPhone 的 iCloud 云备份,或在电脑上备份这台手机,以上数据会和其他 App 的数据一样随整机备份保存,换新手机时也会随备份迁移过去。</p>
-<p>孩子的生日和月龄还可能出现在你发出的反馈里:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
+<p>孩子的生日和月龄还可能出现在你发出的反馈里:你自己写进反馈的话;或者你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
 <p>本 App 的内容(卡片、图鉴词条、出处)打包在安装包里,浏览内容不需要联网,也不会因为浏览而发出数据。朗读功能使用 iPhone 系统自带的语音合成。</p>
 <p>你可以在设置里点「删除生日」删除已保存的生日;删除本 App 会一并删除以上所有本地数据。</p>
 
 <h2>三、打开外部链接</h2>
 <p>点内容里的出处链接时,链接会在你的浏览器里打开。那个网站会收到你的访问请求,适用该网站自己的隐私政策。</p>
 
-<h2>四、使用统计</h2>
-<p>本版本的 App 不收集使用统计(例如打开次数、看了哪几屏)。</p>
+<h2>四、匿名使用统计</h2>
+<p>「匿名使用统计」开着时,本 App 每天最多发出一条使用汇总给 TelemetryDeck(和反馈文字是同一家),在你第二天或之后打开 App 时补发前几天的,不在当天实时发。一条汇总里只有:</p>
+<ul>
+  <li>这一条属于哪一天(日期,不含时刻);</li>
+  <li>那一天打开了几次;</li>
+  <li>那一天各类页面出现了几次(例如首页、图鉴、某一类列表、某一类词条、设置、反馈页)。「家长视角」里和孩子月龄有关的几页(孩子这个月、卡片、卡片与图的出处、CDC 清单、行为词条)只记成一个「成长对照」总次数,不分月龄、不分是哪一张。这个总次数不含孩子的任何信息,但能看出这台设备那天看过家长视角的页面。「人与机器」里按年龄、按能力和各个能力页合起来只记一个「人与机器」总次数,不带生日或月龄;</li>
+  <li>每个次数到 20 封顶,记成「20+」;</li>
+  <li>App 的版本号与构建号;</li>
+  <li>为这一条汇总新生成的一个随机编号。每条都是新的,不重复使用,不是设备标识。</li>
+</ul>
+<p>汇总里没有:孩子的生日、月龄或任何信息,有没有填生日;卡片、词条、图的编号;你写的反馈和搜索的词;广告标识符(IDFA)、厂商标识符(IDFV)或任何长期不变的安装编号;设备型号、系统版本、语言、地区、时区。使用汇总和反馈是两条互不相关的记录,彼此没有共同的编号。</p>
+<p>默认开还是关:按这台设备的 App Store 所在国家或地区定(只在手机上读,不发出去)。欧盟各国、冰岛、挪威、列支敦士登、英国、瑞士、韩国、加拿大默认关;其他国家和地区默认开;读不到时按关处理。第一次打开 App 时会先出一张说明,写明现在是开还是关;在你看到它之前,不计数也不发送。</p>
+<p>怎么关:在「设置 → 使用数据」里关掉「发送匿名使用统计」。关掉后,这台手机上还没发出的汇总立刻删掉,也不再计数。</p>
+<p>用途:决定接下来做哪些内容和功能。</p>
+<p>已经发出的汇总:汇总里没有能认出你的编号,我们找不出「你的那几条」,所以没法逐条删除。用户很少的时候(例如测试阶段),日期、版本号和各类页面的次数放在一起,认识测试者的人仍有可能猜出某一条是谁的,所以我们不说它「完全匿名」。</p>
+<p>TelemetryDeck 自己怎么用这些数据:按它的隐私 FAQ 和数据处理协议(DPA)第 2(2) 条,它处理这些数据不是代我们、也不按我们的指示,我们管不了它的用途;它会把收到的数据汇总后用于自己的分析(例如各种设备和系统版本有多常见),也可能把汇总分析提供给选定的合作方。按同一份 FAQ,对 App 发来的数据,它的服务器不读取 IP 地址,不添加国家或位置,也不保存 IP 地址。以上是 TelemetryDeck 在 2026 年 11 月 27 日公开的说法,我们未另行核实它的服务器实际怎么做。</p>
 
 <h2>五、儿童</h2>
-<p>本 App 面向关注机器人与具身智能的成年人,不是为儿童设计的,也不面向儿童。本 App 不询问孩子的姓名或照片。打开「家长视角」后,家长可以选择填写孩子的生日,App 用它在本机算出月龄,显示对应的发育对照内容;生日保存在这台手机上,App 不会把它发出去(见第二节)。除了随你开启的系统备份保存(见第二节),孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
+<p>本 App 面向关注机器人与具身智能的成年人,不是为儿童设计的,也不面向儿童。本 App 不询问孩子的姓名或照片。打开「家长视角」后,家长可以选择填写孩子的生日,App 用它在本机算出月龄,显示对应的发育对照内容;生日保存在这台手机上,App 不会把它发出去(见第二节)。除了随你开启的系统备份保存(见第二节)和你自己写进反馈的话,孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
 
 <h2>六、第三方</h2>
 <table>
   <tr><th align="left">接收方</th><th align="left">收到什么</th><th align="left">对方的隐私政策</th></tr>
-  <tr><td>TelemetryDeck</td><td>反馈文字及第一节第 1 条所列各项</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
+  <tr><td>TelemetryDeck</td><td>反馈文字及第一节第 1 条所列各项;「匿名使用统计」开着时的使用汇总(第四节所列各项)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
   <tr><td>Apple(iCloud / CloudKit)</td><td>你打开「带上截图」后发送的反馈截图及第一节第 2 条所列各项</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
 </table>
 <p>除此之外,本 App 不把数据发给任何其他方。</p>
@@ -109,6 +125,7 @@
 <ul>
   <li>反馈文字(TelemetryDeck)的保存期限:由 TelemetryDeck 保存;该服务目前没有固定的删除期限,按其公开说明,预计在 7 到 10 年后删除,但不作保证。</li>
   <li>反馈截图(CloudKit)的保存期限:自发送起最长 24 个月,之后删除;你也可以随时要求提前删除。</li>
+  <li>使用汇总(TelemetryDeck)的保存期限:同反馈文字。已经发出的汇总无法逐条删除(见第四节)。</li>
 </ul>
 <p>你可以写信到 <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> 提出删除自己发过的反馈。写明发送的大致时间和内容有助于查找对应的记录(没有账号,只能凭这些信息查找)。我们会删除能找到的对应截图记录;反馈文字能否单独删除取决于 TelemetryDeck 提供的功能,我们会尽力处理并回信告诉你结果。</p>
 
@@ -120,7 +137,7 @@
 
 <section id="en" lang="en">
 <h1>Robots &amp; AI Field Guide Privacy Policy</h1>
-<p class="meta">Effective date: November 27, 2026</p>
+<p class="meta">Effective date: December 4, 2026</p>
 
 <p>This policy explains what data the iPhone app Robots &amp; AI Field Guide (Chinese name 具身图鉴; "the app") sends off your phone, to whom, and why, and what data is kept on your phone. The app is published by Roma Tech LLC ("we").</p>
 
@@ -128,8 +145,8 @@
 <ul>
   <li>The app has no accounts. You do not sign up or sign in.</li>
   <li>The app does no ad tracking, does not use the advertising identifier (IDFA), and does not sell or give data to data brokers.</li>
-  <li>Data leaves your phone in one case only: you write feedback with the feedback flag and tap Send.</li>
-  <li>The child's birthday you can enter in Settings is kept on this phone, and the app does not send it anywhere. Apart from being saved with any device backup you use (see section 2), a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</li>
+  <li>Data leaves your phone in two cases only: you write feedback with the feedback flag and tap Send (see section 1); and, while Anonymous usage stats is on, at most one usage summary a day (see section 4; you can turn it off in Settings).</li>
+  <li>The child's birthday you can enter in Settings is kept on this phone, and the app does not send it anywhere. Apart from being saved with any device backup you use (see section 2) and anything you write into your feedback yourself, a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</li>
 </ul>
 
 <h2>1. Data sent when you choose to send feedback</h2>
@@ -146,6 +163,7 @@
   <li>a random ID created for this one piece of feedback. Each piece of feedback gets a new one; it is not reused and is not a device identifier.</li>
 </ul>
 <p>Purpose: to find and fix the problem you describe, and to see which kinds of problems are most common so we can decide what to improve next.</p>
+<p>TelemetryDeck treats feedback text the same way as usage summaries: it uses the data it receives, in aggregated form, for its own analyses; for data sent from apps, it does not read or store the IP address and adds no country or location (see the end of section 4).</p>
 
 <h3>1.2 Screenshot → Apple iCloud (CloudKit)</h3>
 <p>The Include screenshot switch on the feedback page is off by default. Only if you turn it on before sending is a screenshot uploaded. The switch remembers your last choice: once you turn it on, it stays on for later feedback until you turn it off. The upload works like this: after your feedback text has been delivered, a screenshot of the screen as it was when you tapped the flag is saved to the app's CloudKit public database on Apple iCloud. The app saves with it: the random feedback ID above, the screen name and the build number; your written feedback is not stored on the screenshot record. In addition, CloudKit automatically records on every record the time it was created and modified, an ID for your iCloud account within this app (see below), and an ID for the device the record was sent from (source: the "Record Dictionary" section of Apple's <a href="https://developer.apple.com/library/archive/documentation/DataManagement/Conceptual/CloudKitWebServicesReference/Types.html">CloudKit Web Services Reference</a>, on <code>created</code> / <code>modified</code>).</p>
@@ -164,7 +182,7 @@
 <p>If sending directly fails, you can use the system share sheet instead and choose for yourself how to send it, such as by email or Messages; whether and to whom you send it is up to you, and the app itself uploads nothing. The text sent this way includes the app name, the screen name, the version, the time and what you wrote; if Include screenshot is on, the screenshot is included too. On this path the screen name is sometimes more detailed than when sending directly and may include the ID of a Field Guide entry (such as "Entry robot-figure-03"), but not your child's age in months. Apart from what you type yourself, this text contains no birthday or age. What you send that way is handled by the app and recipients you choose, under their own privacy policies.</p>
 
 <h3>1.5 The network request itself</h3>
-<p>When feedback is sent directly, the TelemetryDeck and Apple servers see the IP address the request comes from and the request information the system adds automatically, as with any network request. The app does not put your IP address into the feedback itself. According to TelemetryDeck’s published information, it does not store IP addresses (we have not independently verified this).</p>
+<p>When feedback or usage stats are sent directly, the TelemetryDeck and Apple servers see the IP address the request comes from and the request information the system adds automatically, as with any network request. In requests to TelemetryDeck, the app replaces the system's default language preference (Accept-Language) with a fixed "en" and the User-Agent, which would show the system version, with a fixed "EmbodiedParent", so these two do not vary with your device. The app does not put your IP address into the feedback or the summary itself. According to TelemetryDeck’s published information, it does not store IP addresses (we have not independently verified this).</p>
 
 <h2>2. Data kept on this phone</h2>
 <p>The following is kept in the app's local storage on this phone. The app does not send these values themselves anywhere and does not sync them through iCloud (for exceptions, see the end of this section and section 5):</p>
@@ -174,26 +192,41 @@
   <li>your content language choice;</li>
   <li>your choice for the Include screenshot switch;</li>
   <li>whether a one-time tip for the read-aloud feature has been shown;</li>
-  <li>whether you chose "browse all ages" in the first-run screen of an earlier version (only if you used that version).</li>
+  <li>whether you chose "browse all ages" in the first-run screen of an earlier version (only if you used that version);</li>
+  <li>the Anonymous usage stats setting, whether you have seen its first-run notice, and the counts for days not yet sent (kept for up to 7 days; for what is sent, see section 4).</li>
 </ul>
 <p>If you use iCloud Backup or back up this phone to a computer, the data above is saved with your device backup like other apps' data, and moves with that backup when you set up a new phone.</p>
-<p>Your child's birthday and age in months may also appear in feedback you send: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
+<p>Your child's birthday and age in months may also appear in feedback you send: in anything you write into your feedback yourself, or when a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
 <p>The app's content (cards, Field Guide entries and their sources) is included in the app itself. Browsing it does not need a network connection and does not send any data. The read-aloud feature uses the iPhone's built-in speech synthesis.</p>
 <p>You can delete a saved birthday with Delete birthday in Settings. Deleting the app deletes all of the local data above.</p>
 
 <h2>3. Opening outside links</h2>
 <p>When you tap a source link in the content, it opens in your browser. That website receives your visit and its own privacy policy applies.</p>
 
-<h2>4. Usage statistics</h2>
-<p>This version of the app does not collect usage statistics (such as how often you open it or which screens you view).</p>
+<h2>4. Anonymous usage stats</h2>
+<p>While Anonymous usage stats is on, the app sends at most one usage summary a day to TelemetryDeck (the same service that receives feedback text). Earlier days are sent the next time you open the app on a later day, not in real time. A summary contains only:</p>
+<ul>
+  <li>which day it is for (the date, no time of day);</li>
+  <li>how many times the app was opened that day;</li>
+  <li>how many times each kind of page appeared that day (such as Home, Field Guide, a kind of list, a kind of entry, Settings, the feedback page). Parent view pages about a child's age (Your child this month, cards, card and figure sources, the CDC checklist, behavior entries) count as one "growth" total, with no age and no record of which one. This total contains nothing about your child, but it does show that the device viewed Parent view pages that day. In Human and Robot, the by-age, by-ability and single-ability pages count together as one "compare" total, with no birthday or age;</li>
+  <li>each count stops at 20 and is recorded as "20+";</li>
+  <li>the app's version and build number;</li>
+  <li>a random ID created for this one summary. Each summary gets a new one; it is not reused and is not a device identifier.</li>
+</ul>
+<p>A summary does not contain: your child's birthday, age or any other information about your child, or whether a birthday was entered; the ID of any card, entry or figure; feedback you wrote or words you searched for; the advertising identifier (IDFA), the identifier for vendor (IDFV) or any long-lived install ID; the device model, system version, language, region or time zone. Usage summaries and feedback are separate records with no ID in common.</p>
+<p>On or off by default: this depends on the country or region of the device's App Store (read on the phone only, not sent). It is off by default in the EU countries, Iceland, Norway, Liechtenstein, the UK, Switzerland, South Korea and Canada; on by default in other countries and regions; and off if the app can't tell. The first time you open the app, a notice says whether it is on or off; nothing is counted or sent before you see it.</p>
+<p>How to turn it off: in Settings → Usage data, turn off Share anonymous usage stats. Summaries this phone hasn't sent yet are deleted right away, and counting stops.</p>
+<p>Purpose: to decide what content and features to work on next.</p>
+<p>Summaries already sent: they carry no ID that could identify you, so we cannot find "yours" and cannot delete them one by one. When there are very few users (for example during testing), the date, the version and the page counts together might still let someone who knows the testers guess whose summary it is, so we do not call it "completely anonymous".</p>
+<p>How TelemetryDeck itself uses this data: according to its Privacy FAQ and section 2(2) of its Data Processing Agreement (DPA), it does not process the data on our behalf or on our instructions, and we have no say over how it uses it. It uses the data it receives, in aggregated form, for its own analyses (such as how common different devices and system versions are), and may make those aggregated analyses available to selected partners. According to the same FAQ, for data sent from apps its servers do not read the IP address, add no country or location, and do not store IP addresses. This is what TelemetryDeck published as of November 27, 2026; we have not independently verified how its servers actually behave.</p>
 
 <h2>5. Children</h2>
-<p>The app is for adults interested in robotics and embodied AI. It is not designed for or directed at children. The app does not ask for a child's name or photo. With Parent view turned on, a parent can choose to enter a child's birthday; the app uses it on the phone to calculate the age in months and show matching child development content. The birthday is kept on this phone and the app does not send it anywhere (see section 2). Apart from being saved with any device backup you use (see section 2), a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
+<p>The app is for adults interested in robotics and embodied AI. It is not designed for or directed at children. The app does not ask for a child's name or photo. With Parent view turned on, a parent can choose to enter a child's birthday; the app uses it on the phone to calculate the age in months and show matching child development content. The birthday is kept on this phone and the app does not send it anywhere (see section 2). Apart from being saved with any device backup you use (see section 2) and anything you write into your feedback yourself, a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
 
 <h2>6. Third parties</h2>
 <table>
   <tr><th align="left">Recipient</th><th align="left">What it receives</th><th align="left">Its privacy policy</th></tr>
-  <tr><td>TelemetryDeck</td><td>Feedback text and the items listed in 1.1</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
+  <tr><td>TelemetryDeck</td><td>Feedback text and the items listed in 1.1; usage summaries while Anonymous usage stats is on (the items listed in section 4)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
   <tr><td>Apple (iCloud / CloudKit)</td><td>Feedback screenshots sent with Include screenshot turned on, and the items listed in 1.2</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
 </table>
 <p>The app sends data to no one else.</p>
@@ -202,6 +235,7 @@
 <ul>
   <li>How long feedback text (TelemetryDeck) is kept: it is kept by TelemetryDeck, which currently has no fixed deletion schedule; according to its published information, it expects to delete such data after 7 to 10 years but does not guarantee this.</li>
   <li>How long feedback screenshots (CloudKit) are kept: up to 24 months from sending, then deleted; you can ask us to delete them earlier at any time.</li>
+  <li>How long usage summaries (TelemetryDeck) are kept: the same as feedback text. Summaries already sent cannot be deleted one by one (see section 4).</li>
 </ul>
 <p>You can email <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> to request deletion of feedback you sent. Including roughly when you sent it and what it said helps locate the matching records (there is no account, so this is the only way to look it up). We will delete the matching screenshot records we can find; whether feedback text can be deleted on its own depends on the features TelemetryDeck provides, and we will do our best and reply with the result.</p>
 
