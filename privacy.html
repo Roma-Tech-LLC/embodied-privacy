@@ -27,16 +27,16 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>具身图鉴 隐私政策</h1>
-<p class="meta">生效日期:2026 年 12 月 4 日</p>
+<p class="meta">生效日期:2026 年 12 月 12 日</p>
 
 <p>本政策说明 iPhone App「具身图鉴」(英文名 Robots &amp; AI Field Guide,以下称「本 App」)会把哪些数据发出这台手机、发给谁、为什么,以及哪些数据保存在手机上。本 App 由 Roma Tech LLC(以下称「我们」)发布。</p>
 
 <h2>一句话总结</h2>
 <ul>
-  <li>本 App 没有账号,不需要注册或登录。</li>
+  <li>本 App 带有一个可选的账号功能(用 Apple 登录,用来保存收藏和点赞,见第五节);不登录也能使用 App 的全部内容。</li>
   <li>本 App 不做广告追踪,不使用广告标识符(IDFA),不把数据卖给或交给数据经纪商。</li>
-  <li>数据只在两种情况下发出:你在反馈旗子里写了反馈、点「发送」(见第一节);「匿名使用统计」开着时,每天最多一条使用汇总(见第四节,可以在设置里关掉)。</li>
-  <li>你在设置里填的孩子生日保存在这台手机上,App 不会把它发出去。除了随你开启的系统备份保存(见第二节)和你自己写进反馈的话,孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</li>
+  <li>数据只在以下几种情况下发出:你在反馈旗子里写了反馈、点「发送」(见第一节);「使用统计」开着时,每天一条打开信号和一条使用汇总(见第四节,可以在设置里关掉);你用 Apple 登录后,账号信息和你的收藏、点赞(见第五节);App 回到前台时取一份全部条目的赞数表(见第五节第 4 条,请求里不带账号,与你登没登录无关)。</li>
+  <li>你在设置里填的孩子生日保存在这台手机上,App 不会把它发出去。除了随你开启的系统备份保存(见第二节)、你自己写进反馈的话,以及登录后收藏的月龄卡的编号里带有月龄段(见第五节第 1 条),孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</li>
 </ul>
 
 <h2>一、你主动发送反馈时会发出的数据</h2>
@@ -75,60 +75,98 @@
 <p>直接发送反馈或使用统计时,TelemetryDeck 和 Apple 的服务器会像收到任何网络请求一样,看到发出请求的 IP 地址和系统自动附带的请求信息。发给 TelemetryDeck 的请求里,App 把系统默认附带的语言偏好(Accept-Language)换成固定的「en」,把带系统版本的 User-Agent 换成固定的「EmbodiedParent」,所以这两项不随你的设备变化。本 App 不把 IP 地址写进反馈或汇总内容。按 TelemetryDeck 的公开说明,它不保存 IP 地址(我们未另行核实)。</p>
 
 <h2>二、留在这台手机上的数据</h2>
-<p>以下数据保存在本 App 在这台手机上的本地存储里,App 不会把这些值本身发出去,也不会通过 iCloud 同步(例外见本节末和第五节):</p>
+<p>以下数据保存在本 App 在这台手机上的本地存储里,App 不会把这些值本身发出去,也不会通过 iCloud 同步(例外见本节末和第六节;你登录后上传的收藏与点赞见第五节):</p>
 <ul>
   <li>孩子的生日(只在你打开「家长视角」并填写时才有),以及由它算出的月龄;</li>
   <li>「家长视角」开关;</li>
   <li>内容语言的选择;</li>
   <li>「带上截图」开关的选择;</li>
   <li>旧版首次引导里是否选过「浏览全部月龄」(只有用过旧版的才有);</li>
-  <li>「匿名使用统计」的开关、首次说明是否看过,以及还没发出的几天计数(最多留 7 天;发出的见第四节)。</li>
+  <li>「使用统计」的开关、首次说明是否看过,以及还没发出的几天计数(最多留 7 天;发出的见第四节)。</li>
+  <li>这台安装的一个随机编号,存在 iOS 钥匙串里(只在这台设备上,不同步到 iCloud;删除 App 后仍保留,重装后沿用)。</li>
+  <li>登录后:登录凭证、你的邮箱(若选了隐藏邮箱则是 Apple 的中转地址)、Apple 给本 App 的账号编号,以及后端给你的统计用账号编号,存在 iOS 钥匙串里(只在这台设备上,不同步到 iCloud;删除 App 后仍保留,重装后会自动恢复登录,直到你退出登录、删除账号或凭证过期);你的收藏与点赞在本机的副本、还没传上去的操作,以及最近一次取到的赞数表。退出登录或删除账号后,本机的收藏、点赞副本和待传操作随之删除。</li>
 </ul>
-<p>如果你开了 iPhone 的 iCloud 云备份,或在电脑上备份这台手机,以上数据会和其他 App 的数据一样随整机备份保存,换新手机时也会随备份迁移过去。</p>
+<p>如果你开了 iPhone 的 iCloud 云备份,或在电脑上备份这台手机,以上数据会和其他 App 的数据一样随整机备份保存。钥匙串里的随机编号、登录凭证、邮箱、Apple 给本 App 的账号编号和统计用账号编号也可能以加密形式随备份保存,但只能恢复到这台 iPhone 上;换新手机时它们不会带过去(新手机上需要重新登录)。</p>
 <p>孩子的生日和月龄还可能出现在你发出的反馈里:你自己写进反馈的话;或者你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
-<p>本 App 的内容(卡片、图鉴词条、出处)打包在安装包里,浏览内容不需要联网,也不会因为浏览而发出数据。</p>
-<p>你可以在设置里点「删除生日」删除已保存的生日;删除本 App 会一并删除以上所有本地数据。</p>
+<p>本 App 的内容(卡片、图鉴词条、出处)打包在安装包里,浏览内容不需要联网,打开某一张卡片或某一条词条也不会发出任何请求。App 回到前台时会取一份赞数表,这是与浏览内容无关的另一个请求(见第五节第 4 条)。</p>
+<p>你可以在设置里点「删除生日」删除已保存的生日;删除本 App 会删除以上除钥匙串外的本地数据;钥匙串里的安装编号和登录信息删 App 后仍在(退出登录或删除账号时会清除登录信息)。</p>
 
 <h2>三、打开外部链接</h2>
 <p>点内容里的出处链接时,链接会在你的浏览器里打开。那个网站会收到你的访问请求,适用该网站自己的隐私政策。</p>
 
-<h2>四、匿名使用统计</h2>
-<p>「匿名使用统计」开着时,本 App 每天最多发出一条使用汇总给 TelemetryDeck(和反馈文字是同一家),在你第二天或之后打开 App 时补发前几天的,不在当天实时发。一条汇总里只有:</p>
+<h2>四、使用统计</h2>
+<p>「使用统计」开着时,本 App 每天第一次打开会发出一条「打开」信号,并在之后打开时补发前几天的使用汇总,都发给 TelemetryDeck(和反馈文字是同一家)。这些数据<b>不是匿名的</b>:它们带着一个能认出「同一台安装」的编号(见下),我们用它数有多少人在用。一条里只有:</p>
 <ul>
   <li>这一条属于哪一天(日期,不含时刻);</li>
   <li>那一天打开了几次;</li>
   <li>那一天各类页面出现了几次(例如首页、图鉴、某一类列表、某一类词条、设置、反馈页)。「家长视角」里和孩子月龄有关的几页(孩子这个月、卡片、卡片与图的出处、CDC 清单、行为词条)只记成一个「成长对照」总次数,不分月龄、不分是哪一张。这个总次数不含孩子的任何信息,但能看出这台设备那天看过家长视角的页面。「人与机器」里按年龄、按能力和各个能力页合起来只记一个「人与机器」总次数,不带生日或月龄;</li>
   <li>每个次数到 20 封顶,记成「20+」;</li>
   <li>App 的版本号与构建号;</li>
-  <li>为这一条汇总新生成的一个随机编号。每条都是新的,不重复使用,不是设备标识。</li>
+  <li>来自哪个渠道(App Store、TestFlight 或开发版;TestFlight 与 App 审核的数据单独存放,不计入正式用户数);</li>
+  <li>一个用户编号:这台安装第一次使用时由 App 自己随机生成的编号,经 SHA-256 哈希后发出,登录与否都发,人数按它计。它不是广告标识符(IDFA)、厂商标识符(IDFV)或设备序列号,不同步到你的其他设备,但在同一台设备上删除 App 再重装后仍是同一个;</li>
+  <li>登录后(从登录次日起),打开信号和汇总里都另带一个由后端给你的账号编号(字段名 <code>EP.account</code>),这样同一个账号的使用能被关联起来。这个编号是用只有后端知道的密钥对账号 id 算出的哈希:TelemetryDeck 自己算不回你的 Apple 账号、邮箱或 Apple 给本 App 的账号编号;但我们的后端握着那把密钥和账号表,账号存在期间,我们能把它对回你的账号,从而在 TelemetryDeck 里筛出该账号的信号和各台设备的安装编号;你删除账号后(以及下面第 6 条说的恢复点过期后),我们也对不回了。每天的打开信号同样带它;没登录或退出登录后都不带;</li>
+  <li>另有一个每条新生成的会话编号,不重复使用。</li>
 </ul>
-<p>汇总里没有:孩子的生日、月龄或任何信息,有没有填生日;卡片、词条、图的编号;你写的反馈和搜索的词;广告标识符(IDFA)、厂商标识符(IDFV)或任何长期不变的安装编号;设备型号、系统版本、语言、地区、时区。使用汇总和反馈是两条互不相关的记录,彼此没有共同的编号。</p>
+<p>汇总里没有:孩子的生日、月龄或任何信息,有没有填生日;卡片、词条、图的编号,你收藏和点赞了什么;你的邮箱和 Apple 给本 App 的账号编号;你写的反馈和搜索的词;广告标识符(IDFA)、厂商标识符(IDFV);设备型号、系统版本、语言、地区、时区。使用统计和反馈是两条互不相关的记录,彼此没有共同的编号。</p>
 <p>默认开还是关:按这台设备的 App Store 所在国家或地区定(只在手机上读,不发出去)。欧盟各国、冰岛、挪威、列支敦士登、英国、瑞士、韩国、加拿大默认关;其他国家和地区默认开;读不到时按关处理。第一次打开 App 时会先出一张说明,写明现在是开还是关;在你看到它之前,不计数也不发送。</p>
-<p>怎么关:在「设置 → 使用数据」里关掉「发送匿名使用统计」。关掉后,这台手机上还没发出的汇总立刻删掉,也不再计数。</p>
+<p>怎么关:在「设置 → 使用数据」里关掉「发送使用统计」。关掉后,这台手机上还没发出的汇总立刻删掉,也不再计数、不再发送(带不带账号编号也就无从谈起)。欧盟等默认关闭的地区,如果你自己打开了使用统计,登录时我们不再另外问一次;登录面板会写明汇总会带账号编号,并告诉你怎么关。</p>
 <p>用途:决定接下来做哪些内容和功能。</p>
-<p>已经发出的汇总:汇总里没有能认出你的编号,我们找不出「你的那几条」,所以没法逐条删除。用户很少的时候(例如测试阶段),日期、版本号和各类页面的次数放在一起,认识测试者的人仍有可能猜出某一条是谁的,所以我们不说它「完全匿名」。</p>
+<p>已经发出的数据:安装编号是随机生成并哈希过的,我们没有从它回到你本人(姓名、邮箱、Apple 账号)的对照表;但登录后,同一台设备的安装编号会和你的账号编号出现在同一批信号里,账号存在期间我们能据此把两者对上。TelemetryDeck 里已发出的汇总和信号,我们目前没有按编号逐条删除的办法。你删除账号之后,账号编号就对不回你了:我们这边不再留有能对回你的东西,但删号后最多 7 天内,Cloudflare 的恢复点里仍可能留有账号表(见第五节第 6 条)。</p>
 <p>TelemetryDeck 自己怎么用这些数据:按它的隐私 FAQ 和数据处理协议(DPA)第 2(2) 条,它处理这些数据不是代我们、也不按我们的指示,我们管不了它的用途;它会把收到的数据汇总后用于自己的分析(例如各种设备和系统版本有多常见),也可能把汇总分析提供给选定的合作方。按同一份 FAQ,对 App 发来的数据,它的服务器不读取 IP 地址,不添加国家或位置,也不保存 IP 地址。以上是 TelemetryDeck 在 2026 年 11 月 27 日公开的说法,我们未另行核实它的服务器实际怎么做。</p>
 
-<h2>五、儿童</h2>
-<p>本 App 面向关注机器人与具身智能的成年人,不是为儿童设计的,也不面向儿童。本 App 不询问孩子的姓名或照片。打开「家长视角」后,家长可以选择填写孩子的生日,App 用它在本机算出月龄,显示对应的发育对照内容;生日保存在这台手机上,App 不会把它发出去(见第二节)。除了随你开启的系统备份保存(见第二节)和你自己写进反馈的话,孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
+<h2>五、账号(用 Apple 登录,可选)</h2>
+<p>账号功能是可选的:不登录,你能看 App 里的全部内容;只有收藏和点赞需要登录(点的时候会弹出登录面板)。登录只用「通过 Apple 登录」,只向 Apple 申请邮箱,不申请你的姓名。</p>
 
-<h2>六、第三方</h2>
+<h3>1. 登录后我们存什么</h3>
+<ul>
+  <li>邮箱:Apple 给我们的邮箱。可能是你的真实邮箱,也可能是你在 Apple 的面板里选「隐藏邮件地址」后 Apple 生成的转发地址;Apple 没给时就是空的。只取自 Apple 签过名的登录凭证;</li>
+  <li>Apple 给本 App 的一个账号编号(对每个 App 都不一样,不是你的 Apple ID);</li>
+  <li>我们自己生成的账号编号、账号创建时间、最近一次登录时间,以及邮箱用途的记录(见第 3 条);</li>
+  <li>Apple 的 refresh token(一种让后端能代你向 Apple 撤销授权的凭据)。它只有一个用途:你删除账号时,用它向 Apple 撤销本 App 的授权;</li>
+  <li>登录凭证:只存它的哈希,180 天有效,用到时自动顺延;退出登录或删除账号时删除;</li>
+  <li>你的收藏与点赞:内容的类别(图鉴词条,含行为词条;或月龄卡)、内容编号、动作(收藏或点赞)和服务器收到的时间。另有一条每天的写入次数,用来防滥用(每人每天最多 200 次有变化的操作);</li>
+</ul>
+<p>月龄卡和行为词条也可以收藏和点赞。我们只存它们的内容编号,不存你填的生日或算出的月龄;但月龄卡的编号里带有月龄段(例如 m12-…),所以从你的收藏里看得出你收藏过哪个月龄段的卡片。</p>
+<p>我们不存:你的姓名、生日、孩子的月龄、你正在看哪一条内容、设备标识。账号编号、邮箱、收藏和点赞都不发给 TelemetryDeck(使用统计里只有第四节写的账号哈希,TelemetryDeck 算不回它,账号存在期间我们自己能对回)。</p>
+
+<h3>2. 存在哪、谁处理</h3>
+<p>这些数据存在 Cloudflare, Inc. 的 D1 数据库里,数据存放地区是美国(Cloudflare 的「美国辖区」)。登录和删除账号时,我们的后端会连到 Apple 的服务器,核验登录凭证、换取并撤销授权。我们自己的运行日志每个请求只留一行:请求编号、接口路径的模式(不含内容编号)、状态码、账号编号的一段哈希、原因码;不含 IP 地址、邮箱、Apple 账号编号、凭证、内容编号和请求内容。Cloudflare 平台自己的访问日志是否记录 IP 地址、记多久,我们未核实。</p>
+
+<h3>3. 邮箱拿来做什么</h3>
+<p>邮箱只用来就账号的事和重要更新联系你。我们不发营销邮件。</p>
+
+<h3>4. 赞数表</h3>
+<p>App 回到前台、而且本机缓存的赞数表已超过 5 分钟时,会向 Cloudflare 取一份全部条目的收藏数和赞数的整张表。这个请求不带账号、不带登录凭证、也不带你正在看哪一条,所以未登录的人也会发出,和「使用统计」的开关无关。和任何网络请求一样,Cloudflare 会收到这台设备的 IP 地址。</p>
+
+<h3>5. 使用统计与账号</h3>
+<p>你登录并且「使用统计」开着时,每天的打开信号和使用汇总都会带一个账号编号,见第四节。关掉使用统计,它们就不再发送,也不再带账号编号。</p>
+
+<h3>6. 删除账号</h3>
+<p>在 App 里:「我的」→ 账号 → 删除账号,确认后当场完成,不需要写信给我们。删除时,我们先向 Apple 撤销本 App 的授权,然后一次删掉你的账号、邮箱、Apple 给本 App 的账号编号、refresh token、登录凭证、全部收藏和点赞,以及写入次数,并从赞数表里扣掉你的那几票。删除后你自己无法恢复。但 Cloudflare D1 的 Time Travel(按时间点恢复)常开、我们关不掉,恢复点目前保留 7 天(Cloudflare 免费档):删号后最多 7 天内,上述数据仍可能留在 Cloudflare 的恢复点里,我们不会去读它,过期后彻底消失。Apple 的服务暂时连不上时,什么都不会被删,你可以稍后重试;个别情况下 App 会请你再走一次 Apple 的登录面板来完成撤销。删除 App 本身不会删除账号。已经发给 TelemetryDeck 的使用信号,我们目前没有按编号删除的办法(见第四节),但删除账号并且恢复点过期之后,我们这边没有留下能把那个账号编号对回你的东西。</p>
+
+<h2>六、儿童</h2>
+<p>本 App 面向关注机器人与具身智能的成年人,不是为儿童设计的,也不面向儿童。本 App 不询问孩子的姓名或照片。打开「家长视角」后,家长可以选择填写孩子的生日,App 用它在本机算出月龄,显示对应的发育对照内容;生日保存在这台手机上,App 不会把它发出去(见第二节)。你登录后收藏或点赞月龄卡时,我们存的是卡片的内容编号,不存生日或月龄,但编号里带有月龄段(见第五节第 1 条)。除了随你开启的系统备份保存(见第二节)、你自己写进反馈的话和这一点,孩子的信息只在一种情况下可能离开手机:你打开「带上截图」后发出的截图恰好拍到了生日或月龄(见第一节第 2 条)。</p>
+
+<h2>七、第三方</h2>
 <table>
   <tr><th align="left">接收方</th><th align="left">收到什么</th><th align="left">对方的隐私政策</th></tr>
-  <tr><td>TelemetryDeck</td><td>反馈文字及第一节第 1 条所列各项;「匿名使用统计」开着时的使用汇总(第四节所列各项)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
+  <tr><td>TelemetryDeck</td><td>反馈文字及第一节第 1 条所列各项;「使用统计」开着时的打开信号与使用汇总(第四节所列各项)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
   <tr><td>Apple(iCloud / CloudKit)</td><td>你打开「带上截图」后发送的反馈截图及第一节第 2 条所列各项</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+  <tr><td>Apple(用 Apple 登录)</td><td>你选择登录时,Apple 的登录面板与服务器处理登录;我们的后端向 Apple 核验登录凭证、换取并撤销授权(第五节)</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+  <tr><td>Cloudflare, Inc.(美国)</td><td>账号数据(第五节第 1 条所列各项);赞数表请求的 IP 地址(第五节第 4 条);登录、删除账号、收藏和点赞的请求</td><td><a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></td></tr>
 </table>
 <p>除此之外,本 App 不把数据发给任何其他方。</p>
 
-<h2>七、保存期限与删除</h2>
+<h2>八、保存期限与删除</h2>
 <ul>
   <li>反馈文字(TelemetryDeck)的保存期限:由 TelemetryDeck 保存;该服务目前没有固定的删除期限,按其公开说明,预计在 7 到 10 年后删除,但不作保证。</li>
   <li>反馈截图(CloudKit)的保存期限:自发送起最长 24 个月,之后删除;你也可以随时要求提前删除。</li>
   <li>使用汇总(TelemetryDeck)的保存期限:同反馈文字。已经发出的汇总无法逐条删除(见第四节)。</li>
+  <li>账号数据(Cloudflare):保存到你删除账号为止;删除在你确认后当场完成,但 Cloudflare D1 的 Time Travel 我们关不掉,恢复点目前保留 7 天(Cloudflare 免费档),删号后最多 7 天内数据仍可能留在恢复点里,我们不会去读它,过期后彻底消失;删除的做法见第五节第 6 条。</li>
 </ul>
-<p>你可以写信到 <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> 提出删除自己发过的反馈。写明发送的大致时间和内容有助于查找对应的记录(没有账号,只能凭这些信息查找)。我们会删除能找到的对应截图记录;反馈文字能否单独删除取决于 TelemetryDeck 提供的功能,我们会尽力处理并回信告诉你结果。</p>
+<p>你可以写信到 <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> 提出删除自己发过的反馈。写明发送的大致时间和内容有助于查找对应的记录(反馈不绑定账号,只能凭这些信息查找;账号数据请直接在 App 里删除,见第五节第 6 条)。我们会删除能找到的对应截图记录;反馈文字能否单独删除取决于 TelemetryDeck 提供的功能,我们会尽力处理并回信告诉你结果。</p>
 
-<h2>八、联系我们</h2>
+<h2>九、联系我们</h2>
 <p>Roma Tech LLC<br>
 邮箱:<a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a></p>
 <p>本页顶部标明当前版本的生效日期。</p>
@@ -136,16 +174,16 @@
 
 <section id="en" lang="en">
 <h1>Robots &amp; AI Field Guide Privacy Policy</h1>
-<p class="meta">Effective date: December 4, 2026</p>
+<p class="meta">Effective date: December 12, 2026</p>
 
 <p>This policy explains what data the iPhone app Robots &amp; AI Field Guide (Chinese name 具身图鉴; "the app") sends off your phone, to whom, and why, and what data is kept on your phone. The app is published by Roma Tech LLC ("we").</p>
 
 <h2>Summary</h2>
 <ul>
-  <li>The app has no accounts. You do not sign up or sign in.</li>
+  <li>The app has an optional account feature (sign in with Apple, to keep saved items and likes; see section 5). You can use all of the app's content without signing in.</li>
   <li>The app does no ad tracking, does not use the advertising identifier (IDFA), and does not sell or give data to data brokers.</li>
-  <li>Data leaves your phone in two cases only: you write feedback with the feedback flag and tap Send (see section 1); and, while Anonymous usage stats is on, at most one usage summary a day (see section 4; you can turn it off in Settings).</li>
-  <li>The child's birthday you can enter in Settings is kept on this phone, and the app does not send it anywhere. Apart from being saved with any device backup you use (see section 2) and anything you write into your feedback yourself, a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</li>
+  <li>Data leaves your phone in these cases only: you write feedback with the feedback flag and tap Send (see section 1); while Usage stats is on, an open signal and a usage summary each day (see section 4; you can turn it off in Settings); after you sign in with Apple, your account details and your saved items and likes (see section 5); and, when the app comes to the foreground, a table of like counts for all items is fetched (see 5.4; the request carries no account and happens whether or not you sign in).</li>
+  <li>The child's birthday you can enter in Settings is kept on this phone, and the app does not send it anywhere. Apart from being saved with any device backup you use (see section 2), anything you write into your feedback yourself, and the fact that the ID of an age card you save after signing in shows an age range (see 5.1), a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</li>
 </ul>
 
 <h2>1. Data sent when you choose to send feedback</h2>
@@ -184,60 +222,98 @@
 <p>When feedback or usage stats are sent directly, the TelemetryDeck and Apple servers see the IP address the request comes from and the request information the system adds automatically, as with any network request. In requests to TelemetryDeck, the app replaces the system's default language preference (Accept-Language) with a fixed "en" and the User-Agent, which would show the system version, with a fixed "EmbodiedParent", so these two do not vary with your device. The app does not put your IP address into the feedback or the summary itself. According to TelemetryDeck’s published information, it does not store IP addresses (we have not independently verified this).</p>
 
 <h2>2. Data kept on this phone</h2>
-<p>The following is kept in the app's local storage on this phone. The app does not send these values themselves anywhere and does not sync them through iCloud (for exceptions, see the end of this section and section 5):</p>
+<p>The following is kept in the app's local storage on this phone. The app does not send these values themselves anywhere and does not sync them through iCloud (for exceptions, see the end of this section and section 6; for the saved items and likes you upload after signing in, see section 5):</p>
 <ul>
   <li>your child's birthday (only if you turn on Parent view and enter it), and the age in months calculated from it;</li>
   <li>the Parent view setting;</li>
   <li>your content language choice;</li>
   <li>your choice for the Include screenshot switch;</li>
   <li>whether you chose "browse all ages" in the first-run screen of an earlier version (only if you used that version);</li>
-  <li>the Anonymous usage stats setting, whether you have seen its first-run notice, and the counts for days not yet sent (kept for up to 7 days; for what is sent, see section 4).</li>
+  <li>the Usage stats setting, whether you have seen its first-run notice, and the counts for days not yet sent (kept for up to 7 days; for what is sent, see section 4).</li>
+  <li>a random ID for this install, kept in the iOS Keychain (on this device only, not synced to iCloud; it survives deleting the app and is reused after reinstalling).</li>
+  <li>after you sign in: the sign-in credential, your email (Apple's relay address if you chose to hide it), the account ID Apple gives this app, and the analytics account ID the backend gives you, kept in the iOS Keychain (on this device only, not synced to iCloud; they stay after you delete the app, and after reinstalling you are signed in again automatically until you sign out, delete your account, or the credential expires); the local copy of your saved items and likes, operations not yet uploaded, and the last like-count table fetched. After you sign out or delete your account, the local copy of saved items and likes and the pending operations are deleted.</li>
 </ul>
-<p>If you use iCloud Backup or back up this phone to a computer, the data above is saved with your device backup like other apps' data, and moves with that backup when you set up a new phone.</p>
+<p>If you use iCloud Backup or back up this phone to a computer, the data above is saved with your device backup like other apps' data. The random ID, the sign-in credential, your email, the account ID Apple gave this app and the usage-stats account ID in the keychain may also be saved in the backup in encrypted form, but they can only be restored onto this same iPhone; they do not move to a new phone (on a new phone you will need to sign in again).</p>
 <p>Your child's birthday and age in months may also appear in feedback you send: in anything you write into your feedback yourself, or when a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
-<p>The app's content (cards, Field Guide entries and their sources) is included in the app itself. Browsing it does not need a network connection and does not send any data.</p>
-<p>You can delete a saved birthday with Delete birthday in Settings. Deleting the app deletes all of the local data above.</p>
+<p>The app's content (cards, Field Guide entries and their sources) is included in the app itself. Browsing it does not need a network connection, and opening a card or an entry sends no request. When the app comes to the foreground it fetches a like-count table; that is a separate request unrelated to browsing (see 5.4).</p>
+<p>You can delete a saved birthday with Delete birthday in Settings. Deleting the app deletes the local data above except what is in the Keychain; the install ID and sign-in details there remain after the app is deleted (signing out or deleting your account clears the sign-in details).</p>
 
 <h2>3. Opening outside links</h2>
 <p>When you tap a source link in the content, it opens in your browser. That website receives your visit and its own privacy policy applies.</p>
 
-<h2>4. Anonymous usage stats</h2>
-<p>While Anonymous usage stats is on, the app sends at most one usage summary a day to TelemetryDeck (the same service that receives feedback text). Earlier days are sent the next time you open the app on a later day, not in real time. A summary contains only:</p>
+<h2>4. Usage stats</h2>
+<p>While Usage stats is on, the first time you open the app each day it sends an "open" signal, and on later opens it sends the usage summaries of earlier days, all to TelemetryDeck (the same service that receives feedback text). This data is <b>not anonymous</b>: it carries an ID that recognizes the same install (see below), which we use to count how many people use the app. Each item contains only:</p>
 <ul>
   <li>which day it is for (the date, no time of day);</li>
   <li>how many times the app was opened that day;</li>
   <li>how many times each kind of page appeared that day (such as Home, Field Guide, a kind of list, a kind of entry, Settings, the feedback page). Parent view pages about a child's age (Your child this month, cards, card and figure sources, the CDC checklist, behavior entries) count as one "growth" total, with no age and no record of which one. This total contains nothing about your child, but it does show that the device viewed Parent view pages that day. In Human and Robot, the by-age, by-ability and single-ability pages count together as one "compare" total, with no birthday or age;</li>
   <li>each count stops at 20 and is recorded as "20+";</li>
   <li>the app's version and build number;</li>
-  <li>a random ID created for this one summary. Each summary gets a new one; it is not reused and is not a device identifier.</li>
+  <li>the channel it came from (App Store, TestFlight or a development build; TestFlight and App Review data is stored separately and not counted as real users);</li>
+  <li>a user ID: a random ID the app generates for this install the first time it is used, sent as a SHA-256 hash whether or not you are signed in; user counts go by it. It is not the advertising identifier (IDFA), the identifier for vendor (IDFV) or a device serial number, and it does not sync to your other devices, but on the same device it stays the same after you delete and reinstall the app;</li>
+  <li>once you sign in (from the day after), each open signal and each summary also carries an account ID given by the backend (field name <code>EP.account</code>), so usage under one account can be linked. It is a hash of your account ID computed with a key only the backend holds: TelemetryDeck itself cannot work it back to your Apple account, your email or the account ID Apple gives this app; but our backend holds that key and the accounts table, so while the account exists we can match it to your account, and so pick out that account's signals and the install IDs of its devices in TelemetryDeck. After you delete your account (and once the recovery points described in 5.6 expire) we can no longer match it. The daily open signal carries it too. It is not carried when you are not signed in or after you sign out;</li>
+  <li>a session ID created fresh for each item, never reused.</li>
 </ul>
-<p>A summary does not contain: your child's birthday, age or any other information about your child, or whether a birthday was entered; the ID of any card, entry or figure; feedback you wrote or words you searched for; the advertising identifier (IDFA), the identifier for vendor (IDFV) or any long-lived install ID; the device model, system version, language, region or time zone. Usage summaries and feedback are separate records with no ID in common.</p>
+<p>These do not contain: your child's birthday, age or any other information about your child, or whether a birthday was entered; the ID of any card, entry or figure, or what you saved and liked; your email or the account ID Apple gives this app; feedback you wrote or words you searched for; the advertising identifier (IDFA) or the identifier for vendor (IDFV); the device model, system version, language, region or time zone. Usage stats and feedback are separate records with no ID in common.</p>
 <p>On or off by default: this depends on the country or region of the device's App Store (read on the phone only, not sent). It is off by default in the EU countries, Iceland, Norway, Liechtenstein, the UK, Switzerland, South Korea and Canada; on by default in other countries and regions; and off if the app can't tell. The first time you open the app, a notice says whether it is on or off; nothing is counted or sent before you see it.</p>
-<p>How to turn it off: in Settings → Usage data, turn off Share anonymous usage stats. Summaries this phone hasn't sent yet are deleted right away, and counting stops.</p>
+<p>How to turn it off: in Settings → Usage data, turn off Share usage stats. Summaries this phone hasn't sent yet are deleted right away, and counting and sending stop (so nothing carries an account ID either). In the EU and other regions where it is off by default, if you turn Usage stats on yourself, we do not ask again when you sign in; the sign-in panel states that summaries will carry an account ID and tells you how to turn it off.</p>
 <p>Purpose: to decide what content and features to work on next.</p>
-<p>Summaries already sent: they carry no ID that could identify you, so we cannot find "yours" and cannot delete them one by one. When there are very few users (for example during testing), the date, the version and the page counts together might still let someone who knows the testers guess whose summary it is, so we do not call it "completely anonymous".</p>
+<p>Data already sent: the install ID is random and hashed, we have no table that leads from it back to you (name, email, Apple account); but after you sign in, a device's install ID and your account ID appear in the same signals, and while the account exists we can use that to link the two. For the summaries and signals already sent to TelemetryDeck, we currently have no way to delete them by ID. After you delete your account, the account ID can no longer be matched back to you: we no longer hold anything that links it to you, but for up to 7 days after deletion Cloudflare's recovery points may still hold the accounts table (see 5.6).</p>
 <p>How TelemetryDeck itself uses this data: according to its Privacy FAQ and section 2(2) of its Data Processing Agreement (DPA), it does not process the data on our behalf or on our instructions, and we have no say over how it uses it. It uses the data it receives, in aggregated form, for its own analyses (such as how common different devices and system versions are), and may make those aggregated analyses available to selected partners. According to the same FAQ, for data sent from apps its servers do not read the IP address, add no country or location, and do not store IP addresses. This is what TelemetryDeck published as of November 27, 2026; we have not independently verified how its servers actually behave.</p>
 
-<h2>5. Children</h2>
-<p>The app is for adults interested in robotics and embodied AI. It is not designed for or directed at children. The app does not ask for a child's name or photo. With Parent view turned on, a parent can choose to enter a child's birthday; the app uses it on the phone to calculate the age in months and show matching child development content. The birthday is kept on this phone and the app does not send it anywhere (see section 2). Apart from being saved with any device backup you use (see section 2) and anything you write into your feedback yourself, a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
+<h2>5. Account (Sign in with Apple, optional)</h2>
+<p>The account feature is optional: without signing in you can read everything in the app; only saving and liking need an account (a sign-in panel appears when you tap them). Signing in uses Sign in with Apple only, and asks Apple only for your email, not your name.</p>
 
-<h2>6. Third parties</h2>
+<h3>5.1 What we store when you sign in</h3>
+<ul>
+  <li>Email: the email Apple gives us. It may be your real email, or the relay address Apple creates if you choose Hide My Email in Apple's panel; it is empty if Apple gives none. It is taken only from the sign-in credential Apple has signed;</li>
+  <li>an account ID Apple creates for this app (different for every app; it is not your Apple ID);</li>
+  <li>an account ID we generate, the time the account was created, the time of your last sign-in, and a record of what the email may be used for (see 5.3);</li>
+  <li>Apple's refresh token (a credential that lets the backend revoke authorization with Apple on your behalf). It has one purpose: when you delete your account, it is used to revoke this app's authorization with Apple;</li>
+  <li>a sign-in credential: only its hash is stored; it is valid for 180 days and renews automatically when used; it is deleted when you sign out or delete your account;</li>
+  <li>your saved items and likes: the kind of content (a Field Guide entry, including behavior entries; or an age card), the content ID, the action (save or like) and the time the server received it. A per-day write count is also kept to prevent abuse (at most 200 changing operations per person per day).</li>
+</ul>
+<p>Age cards and behavior entries can also be saved and liked. We store only their content IDs, not the birthday you entered or an age calculated from it; but the ID of an age card carries its age range (for example m12-…), so your saved items show which age ranges of cards you have saved.</p>
+<p>We do not store: your name, your birthday, your child's age in months, which item you are looking at, or device identifiers. The account ID, email, saved items and likes are not sent to TelemetryDeck (usage stats carry only the account hash described in section 4; TelemetryDeck cannot work it back, but while the account exists we can).</p>
+
+<h3>5.2 Where it is kept and who processes it</h3>
+<p>This data is kept in a Cloudflare, Inc. D1 database, with the data location set to the United States (Cloudflare's "us" jurisdiction). When you sign in or delete your account, our backend contacts Apple's servers to verify the sign-in credential and to exchange and revoke authorization. Our own operational log keeps one line per request: a request ID, the route pattern (without the content ID), the status code, a short hash of the account ID, and a reason code; it holds no IP address, email, Apple account ID, credential, content ID or request body. Whether Cloudflare's own platform access logs record IP addresses, and for how long, we have not verified.</p>
+
+<h3>5.3 What the email is used for</h3>
+<p>The email is used only to contact you about your account and important updates. We do not send marketing email.</p>
+
+<h3>5.4 The like-count table</h3>
+<p>When the app comes to the foreground and the like-count table on your phone is more than 5 minutes old, it fetches from Cloudflare one whole table of the save and like counts of all items. The request carries no account, no sign-in credential and no indication of which item you are looking at, so it is sent by people who are not signed in as well, and it does not depend on the Usage stats switch. As with any network request, Cloudflare receives this device's IP address.</p>
+
+<h3>5.5 Usage stats and your account</h3>
+<p>When you are signed in and Usage stats is on, the daily open signal and the daily usage summary both carry an account ID; see section 4. If you turn Usage stats off, they are no longer sent and so carry no account ID.</p>
+
+<h3>5.6 Deleting your account</h3>
+<p>In the app: Me → Account → Delete account. After you confirm, it is done on the spot; you do not need to write to us. When you delete, we first revoke this app's authorization with Apple, then delete in one step your account, email, the account ID Apple gave this app, the refresh token, the sign-in credentials, all your saved items and likes and the write counts, and take your votes out of the count table. You cannot undo it yourself. However, Cloudflare D1 Time Travel (point-in-time recovery) is always on and we cannot turn it off; recovery points are currently kept for 7 days (Cloudflare free plan), so for up to 7 days after deletion the data above may still sit in Cloudflare's recovery points. We do not read it, and it disappears for good once the recovery points expire. If Apple's service cannot be reached for the moment, nothing is deleted and you can try again later; in some cases the app asks you to go through Apple's sign-in panel once more to complete the revocation. Deleting the app itself does not delete the account. For usage signals already sent to TelemetryDeck we currently have no way to delete them by ID (see section 4), but once you delete your account and the recovery points expire, nothing is left on our side that can link that account ID back to you.</p>
+
+<h2>6. Children</h2>
+<p>The app is for adults interested in robotics and embodied AI. It is not designed for or directed at children. The app does not ask for a child's name or photo. With Parent view turned on, a parent can choose to enter a child's birthday; the app uses it on the phone to calculate the age in months and show matching child development content. The birthday is kept on this phone and the app does not send it anywhere (see section 2). When you save or like an age card after signing in, we store the card's content ID, not a birthday or age, but the ID carries an age range (see 5.1). Apart from being saved with any device backup you use (see section 2), anything you write into your feedback yourself, and that point, a child's information could leave the phone in only one case: a screenshot you send with Include screenshot turned on happens to show the birthday or age (see 1.2).</p>
+
+<h2>7. Third parties</h2>
 <table>
   <tr><th align="left">Recipient</th><th align="left">What it receives</th><th align="left">Its privacy policy</th></tr>
-  <tr><td>TelemetryDeck</td><td>Feedback text and the items listed in 1.1; usage summaries while Anonymous usage stats is on (the items listed in section 4)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
+  <tr><td>TelemetryDeck</td><td>Feedback text and the items listed in 1.1; open signals and usage summaries while Usage stats is on (the items listed in section 4)</td><td><a href="https://telemetrydeck.com/privacy/">telemetrydeck.com/privacy</a></td></tr>
   <tr><td>Apple (iCloud / CloudKit)</td><td>Feedback screenshots sent with Include screenshot turned on, and the items listed in 1.2</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+  <tr><td>Apple (Sign in with Apple)</td><td>If you choose to sign in, Apple's sign-in panel and servers handle the sign-in; our backend contacts Apple to verify the sign-in credential and to exchange and revoke authorization (section 5)</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+  <tr><td>Cloudflare, Inc. (United States)</td><td>Account data (the items listed in 5.1); the IP address of like-count table requests (5.4); sign-in, account deletion, save and like requests</td><td><a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></td></tr>
 </table>
 <p>The app sends data to no one else.</p>
 
-<h2>7. Retention and deletion</h2>
+<h2>8. Retention and deletion</h2>
 <ul>
   <li>How long feedback text (TelemetryDeck) is kept: it is kept by TelemetryDeck, which currently has no fixed deletion schedule; according to its published information, it expects to delete such data after 7 to 10 years but does not guarantee this.</li>
   <li>How long feedback screenshots (CloudKit) are kept: up to 24 months from sending, then deleted; you can ask us to delete them earlier at any time.</li>
   <li>How long usage summaries (TelemetryDeck) are kept: the same as feedback text. Summaries already sent cannot be deleted one by one (see section 4).</li>
+  <li>How long account data (Cloudflare) is kept: until you delete your account; deletion is done on the spot once you confirm, but Cloudflare D1 Time Travel cannot be turned off by us and its recovery points are currently kept for 7 days (Cloudflare free plan), so for up to 7 days after deletion the data may still sit in them; we do not read it, and it is gone for good once they expire; for how deletion works, see 5.6.</li>
 </ul>
-<p>You can email <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> to request deletion of feedback you sent. Including roughly when you sent it and what it said helps locate the matching records (there is no account, so this is the only way to look it up). We will delete the matching screenshot records we can find; whether feedback text can be deleted on its own depends on the features TelemetryDeck provides, and we will do our best and reply with the result.</p>
+<p>You can email <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a> to request deletion of feedback you sent. Including roughly when you sent it and what it said helps locate the matching records (feedback is not tied to an account, so this is the only way to look it up; for account data, delete the account in the app, see 5.6). We will delete the matching screenshot records we can find; whether feedback text can be deleted on its own depends on the features TelemetryDeck provides, and we will do our best and reply with the result.</p>
 
-<h2>8. Contact</h2>
+<h2>9. Contact</h2>
 <p>Roma Tech LLC<br>
 Email: <a href="mailto:roma.tech.ai@gmail.com">roma.tech.ai@gmail.com</a></p>
 <p>The effective date of the current version is shown at the top of this page.</p>
